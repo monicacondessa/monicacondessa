@@ -19,7 +19,8 @@ I turn complex biological and business data into clear, actionable insights.
 
 ## 🧬 About me
 
-My academic path in Biotechnology gives me an edge when working with health, pharma, and life sciences data — I understand the domain, not just the numbers. Currently completing a Data Analyst certification, with hands-on experience in data cleaning, exploratory analysis, and business intelligence dashboards.
+My academic path in Biotechnology gives me an edge when working with health, pharma, and life sciences data — I understand the domain, not just the numbers. 
+Currently completing a Data Analyst certification, with hands-on experience in data cleaning, exploratory analysis, and business intelligence dashboards.
 
 ---
 
@@ -27,10 +28,7 @@ My academic path in Biotechnology gives me an edge when working with health, pha
 
 | Project | Tools | Description |
 |---|---|---|
-| [🏥 SNS Health Data Analysis](#) | Python · SQL | Exploratory analysis of Portuguese public health data — hospitalisation patterns and regional trends. |
-| [📊 Business Intelligence Dashboard](#) | Power BI | End-to-end BI dashboard answering 3 key business questions, built for decision-makers. |
-| 🔬 Life Sciences Data Project *(coming soon)* | Python · R | Domain-specific analysis combining biotechnology knowledge with data analytics. |
-
+| [🏥 SNS Health Data Analysis](#) | Python · SQL · Power BI | Exploratory analysis of Portuguese public health data — hospitalisation patterns and regional trends.
 ---
 
 ## 📬 Let's connect
